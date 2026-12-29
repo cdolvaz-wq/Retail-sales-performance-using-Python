@@ -46,8 +46,10 @@ However, the loss transaction rate of 18.72% suggests that a considerable propor
 
 ## Key Findings
 ### Sales and Profit Trends Over Time (2011–2014)
-- Annual sales increased by approximately 52% between 2011 and 2014.
-- Annual profits increased by approximately 88% over the same period.
+- Annual sales increased by approximately 52% between 2011 and 2014. (monthly_sales_profit_trend.png<img width="4153" height="1752" alt="monthly_sales_profit_trend" src="https://github.com/user-attachments/assets/14621c76-7f49-455b-9938-38b558078317" />
+)
+- Annual profits increased by approximately 88% over the same period. (<img width="2953" height="1752" alt="yearly_sales_profit" src="https://github.com/user-attachments/assets/d48d33b1-a9fc-4274-ba96-1567677c2612" />
+)
 - Both sales and profits reached their highest annual levels in 2014.
 - Monthly fluctuations suggest potential seasonal patterns requiring further investigation.
 - Sales growth did not always correspond to proportional profit growth.
