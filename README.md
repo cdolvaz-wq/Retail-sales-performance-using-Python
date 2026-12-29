@@ -1,7 +1,7 @@
 ## Retail Sales Performance Analysis Using Python
 
 ## Project Overview
-This project analyzes the sales performance of a Superstore dataset using Python.The goal is to identify revenue trends, profitability patterns, customer behaviour,
+This project analyzes the sales performance of a Superstore dataset using Python. The goal is to identify revenue trends, profitability patterns, customer behaviour,
 regional performance, product performance, and business opportunities.
 
 ## Objectives
