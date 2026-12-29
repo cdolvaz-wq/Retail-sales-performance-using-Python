@@ -26,7 +26,9 @@ Retail businesses face challenges in identifying the factors that influence sale
 
 ## Dataset Description
 The analysis uses the **Superstore Sales** dataset, publicly available on Kaggle.
-**Dataset Source:** [Superstore Sales - Kaggle](https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales)
+
+**Dataset Source:** [Superstore Sales - Kaggle](https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales).
+
 The dataset contains historical retail transactions, including information on sales, profits, discounts, product categories, customer segments, geographical regions, and shipping modes. These variables enable the exploration of sales trends, profitability patterns, customer purchasing behaviour, and potential opportunities for business improvement.
 
    
@@ -38,6 +40,7 @@ The dataset contains historical retail transactions, including information on sa
 - Overall Profit Margin: 12.47%
 - Average Discount: 15.62%
 - Loss Transaction Rate: 18.72%
+
 The results indicate that the business generated approximately $2.3 million in sales and $286,397 in profit, corresponding to an overall profit margin of 12.47%.
 However, the loss transaction rate of 18.72% suggests that a considerable proportion of transactions were unprofitable, highlighting the importance of investigating profitability across products, discounts, and customer segments.
 
