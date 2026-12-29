@@ -13,10 +13,15 @@ Retail businesses face challenges in identifying the factors that influence sale
 
 ### Key Business Questions
 **Sales Trends:** How do sales and profits vary over time?
+
 **Product Performance:** Which product categories and subcategories generate the highest sales and profits?
+
 **Regional Performance:** Which regions and customer segments contribute most to overall business performance?
+
 **Discount Analysis:** How are discount levels associated with sales and profitability?
+
 **Shipping Performance:** How do different shipping modes relate to sales performance and profitability?
+
 **Business Opportunities:** What insights can support improvements in pricing strategies, product management, and operational efficiency?
 
 ## Dataset Description
